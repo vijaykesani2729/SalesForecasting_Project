@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 End-to-End Sales Forecasting & Demand Intelligence System
 
 An end-to-end machine learning and time series forecasting project that analyzes historical retail sales data to predict future demand, detect anomalies, segment products, and provide business insights through an interactive Streamlit dashboard.
@@ -313,3 +314,6 @@ Internship Project
 ---
 
 ## ⭐ If you found this project useful, consider giving it a star on GitHub!
+=======
+# SalesForecasting_Project
+>>>>>>> d36dd0cfaf70d3732c6459a17b454354264d81fa
